@@ -1,0 +1,962 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NEXUS Exchange | Премиум обмен валют</title>
+    <meta name="description" content="Безопасный обмен криптовалют с KYC проверкой. USDT, BTC, ETH в рубли и другие валюты.">
+    <meta name="keywords" content="обмен криптовалют, USDT, Bitcoin, Ethereum, обменник, KYC">
+    <!-- GTIN для идентификации сервиса -->
+    <meta name="gtin" content="5067890123456">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- Background Elements -->
+    <div class="background-animation">
+        <div class="floating-shapes">
+            <div class="shape shape-1"></div>
+            <div class="shape shape-2"></div>
+            <div class="shape shape-3"></div>
+            <div class="shape shape-4"></div>
+        </div>
+        <div class="grid-lines"></div>
+        <div class="particles" id="particles-js"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="glass-header">
+        <nav class="navbar">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fas fa-exchange-alt"></i>
+                </div>
+                <span class="logo-text">NEXUS<span class="logo-highlight">EX</span></span>
+            </div>
+            
+            <div class="nav-links">
+                <a href="#exchange" class="nav-link">Обмен</a>
+                <a href="#rates" class="nav-link">Курсы</a>
+                <a href="#benefits" class="nav-link">Преимущества</a>
+                <a href="#faq" class="nav-link">FAQ</a>
+                <div class="theme-toggle">
+                    <div class="toggle-track">
+                        <div class="toggle-thumb"></div>
+                    </div>
+                    <i class="fas fa-sun"></i>
+                    <i class="fas fa-moon"></i>
+                </div>
+            </div>
+            
+            <div class="mobile-menu-btn">
+                <div class="menu-line"></div>
+                <div class="menu-line"></div>
+                <div class="menu-line"></div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="container">
+        <!-- Hero Section -->
+        <section class="hero-section">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <span>Безопасно</span>
+                    <span class="dot"></span>
+                    <span>Анонимно</span>
+                    <span class="dot"></span>
+                    <span>Быстро</span>
+                </div>
+                
+                <h1 class="hero-title">
+                    <span class="title-line">Обмен <span class="highlight">криптовалют</span></span>
+                    <span class="title-line">с <span class="typewriter">KYC проверкой</span></span>
+                    <span class="title-line">за <span class="count-up" data-count="5">0</span> минут</span>
+                </h1>
+                
+                <p class="hero-subtitle">
+                    Профессиональный обмен с лучшим курсом на рынке. 
+                    <span class="animated-underline">Полная безопасность и конфиденциальность.</span>
+                </p>
+                
+                <div class="hero-stats">
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="100">
+                        <div class="stat-icon">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                        <div class="stat-number" data-count="15000">0</div>
+                        <div class="stat-label">Успешных обменов</div>
+                    </div>
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="200">
+                        <div class="stat-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="stat-number" data-count="99.8">0</div>
+                        <div class="stat-label">% Положительных</div>
+                    </div>
+                    <div class="stat-card" data-aos="fade-up" data-aos-delay="300">
+                        <div class="stat-icon">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                        <div class="stat-number" data-count="5">0</div>
+                        <div class="stat-label">Минут в среднем</div>
+                    </div>
+                </div>
+                
+                <div class="hero-cta">
+                    <button class="cta-button" id="startExchange">
+                        <span>Начать обмен</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                    <a href="#rates" class="secondary-button">
+                        <i class="fas fa-chart-line"></i>
+                        <span>Смотреть курсы</span>
+                    </a>
+                </div>
+            </div>
+            
+            <div class="hero-visual">
+                <div class="visual-card">
+                    <div class="card-chip">
+                        <i class="fas fa-microchip"></i>
+                    </div>
+                    <div class="card-shine"></div>
+                    <div class="card-content">
+                        <div class="card-header">
+                            <div class="card-logo">NEXUS</div>
+                            <div class="card-type">PREMIUM</div>
+                        </div>
+                        <div class="card-number">
+                            <span>●●●●</span>
+                            <span>●●●●</span>
+                            <span>●●●●</span>
+                            <span id="randomNumber">1234</span>
+                        </div>
+                        <div class="card-footer">
+                            <div class="card-holder">
+                                <span>ВЛАДЕЛЕЦ</span>
+                                <strong>KYC VERIFIED</strong>
+                            </div>
+                            <div class="card-expiry">
+                                <span>ДЕЙСТВ.</span>
+                                <strong>∞/∞</strong>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="floating-coins">
+                    <div class="coin coin-btc">
+                        <i class="fab fa-btc"></i>
+                    </div>
+                    <div class="coin coin-eth">
+                        <i class="fab fa-ethereum"></i>
+                    </div>
+                    <div class="coin coin-usdt">
+                        <i class="fas fa-dollar-sign"></i>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Exchange Calculator -->
+        <section class="exchange-section" id="exchange">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Калькулятор обмена</h2>
+                <p class="section-subtitle">Введите сумму для мгновенного расчета</p>
+            </div>
+            
+            <div class="calculator-container" data-aos="fade-up" data-aos-delay="100">
+                <div class="calculator-header">
+                    <div class="calculator-tabs">
+                        <button class="tab active" data-tab="exchange">Обмен</button>
+                        <button class="tab" data-tab="limits">Лимиты</button>
+                        <button class="tab" data-tab="info">Информация</button>
+                    </div>
+                    <div class="calculator-badge">
+                        <i class="fas fa-bolt"></i>
+                        <span>Мгновенный расчет</span>
+                    </div>
+                </div>
+                
+                <div class="exchange-wrapper">
+                    <!-- From Card -->
+                    <div class="exchange-card from-card">
+                        <div class="card-header">
+                            <h3>Отдаете</h3>
+                            <div class="balance">
+                                <span>Доступно:</span>
+                                <strong class="balance-amount">0.00 USDT</strong>
+                            </div>
+                        </div>
+                        
+                        <div class="amount-input-wrapper">
+                            <div class="input-group">
+                                <input type="number" id="fromAmount" class="amount-input" placeholder="0.00" min="0" step="0.01">
+                                <div class="input-label">Сумма</div>
+                            </div>
+                            <div class="currency-selector">
+                                <div class="selected-currency" id="fromCurrency">
+                                    <img src="https://cryptologos.cc/logos/tether-usdt-logo.png" alt="USDT">
+                                    <span>USDT</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                                <div class="currency-dropdown" id="fromDropdown">
+                                    <div class="dropdown-search">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" placeholder="Поиск валюты...">
+                                    </div>
+                                    <div class="currency-list">
+                                        <div class="currency-option" data-currency="USDT">
+                                            <img src="https://cryptologos.cc/logos/tether-usdt-logo.png" alt="USDT">
+                                            <div class="currency-info">
+                                                <span class="currency-name">USDT</span>
+                                                <span class="currency-full">Tether</span>
+                                            </div>
+                                        </div>
+                                        <div class="currency-option" data-currency="BTC">
+                                            <img src="https://cryptologos.cc/logos/bitcoin-btc-logo.png" alt="BTC">
+                                            <div class="currency-info">
+                                                <span class="currency-name">BTC</span>
+                                                <span class="currency-full">Bitcoin</span>
+                                            </div>
+                                        </div>
+                                        <div class="currency-option" data-currency="ETH">
+                                            <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="ETH">
+                                            <div class="currency-info">
+                                                <span class="currency-name">ETH</span>
+                                                <span class="currency-full">Ethereum</span>
+                                            </div>
+                                        </div>
+                                        <div class="currency-option" data-currency="RUB">
+                                            <div class="currency-icon">
+                                                <i class="fas fa-ruble-sign"></i>
+                                            </div>
+                                            <div class="currency-info">
+                                                <span class="currency-name">RUB</span>
+                                                <span class="currency-full">Российский рубль</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="amount-slider">
+                            <div class="slider-labels">
+                                <span>10</span>
+                                <span>100</span>
+                                <span>1 000</span>
+                                <span>10 000</span>
+                            </div>
+                            <input type="range" id="amountSlider" min="10" max="10000" value="100" class="slider">
+                        </div>
+                        
+                        <div class="quick-amounts">
+                            <button class="quick-amount" data-amount="100">100</button>
+                            <button class="quick-amount" data-amount="500">500</button>
+                            <button class="quick-amount" data-amount="1000">1 000</button>
+                            <button class="quick-amount" data-amount="5000">5 000</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Exchange Center -->
+                    <div class="exchange-center">
+                        <button class="swap-button" id="swapCurrencies">
+                            <div class="swap-icon">
+                                <i class="fas fa-exchange-alt"></i>
+                            </div>
+                            <div class="swap-ripple"></div>
+                        </button>
+                        
+                        <div class="exchange-info">
+                            <div class="rate-display">
+                                <span class="rate-label">Курс</span>
+                                <div class="rate-value" id="exchangeRate">
+                                    <span>1 USDT = 89.50 RUB</span>
+                                    <div class="rate-change" id="rateChange">
+                                        <i class="fas fa-arrow-up"></i>
+                                        <span>+0.5%</span>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="fee-display">
+                                <span class="fee-label">Комиссия</span>
+                                <span class="fee-value">0.5%</span>
+                            </div>
+                        </div>
+                        
+                        <div class="exchange-timer">
+                            <i class="fas fa-clock"></i>
+                            <span>Курс обновляется через: <strong id="rateTimer">15</strong>с</span>
+                        </div>
+                    </div>
+                    
+                    <!-- To Card -->
+                    <div class="exchange-card to-card">
+                        <div class="card-header">
+                            <h3>Получаете</h3>
+                            <div class="fee">
+                                <span>Комиссия:</span>
+                                <strong class="fee-amount">0.5%</strong>
+                            </div>
+                        </div>
+                        
+                        <div class="amount-input-wrapper">
+                            <div class="input-group">
+                                <input type="number" id="toAmount" class="amount-input" placeholder="0.00" readonly>
+                                <div class="input-label">Сумма к получению</div>
+                            </div>
+                            <div class="currency-selector">
+                                <div class="selected-currency" id="toCurrency">
+                                    <div class="currency-icon">
+                                        <i class="fas fa-ruble-sign"></i>
+                                    </div>
+                                    <span>RUB</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </div>
+                                <div class="currency-dropdown" id="toDropdown">
+                                    <div class="dropdown-search">
+                                        <i class="fas fa-search"></i>
+                                        <input type="text" placeholder="Поиск валюты...">
+                                    </div>
+                                    <div class="currency-list">
+                                        <div class="currency-option" data-currency="RUB">
+                                            <div class="currency-icon">
+                                                <i class="fas fa-ruble-sign"></i>
+                                            </div>
+                                            <div class="currency-info">
+                                                <span class="currency-name">RUB</span>
+                                                <span class="currency-full">Российский рубль</span>
+                                            </div>
+                                        </div>
+                                        <div class="currency-option" data-currency="USDT">
+                                            <img src="https://cryptologos.cc/logos/tether-usdt-logo.png" alt="USDT">
+                                            <div class="currency-info">
+                                                <span class="currency-name">USDT</span>
+                                                <span class="currency-full">Tether</span>
+                                            </div>
+                                        </div>
+                                        <div class="currency-option" data-currency="BTC">
+                                            <img src="https://cryptologos.cc/logos/bitcoin-btc-logo.png" alt="BTC">
+                                            <div class="currency-info">
+                                                <span class="currency-name">BTC</span>
+                                                <span class="currency-full">Bitcoin</span>
+                                            </div>
+                                        </div>
+                                        <div class="currency-option" data-currency="ETH">
+                                            <img src="https://cryptologos.cc/logos/ethereum-eth-logo.png" alt="ETH">
+                                            <div class="currency-info">
+                                                <span class="currency-name">ETH</span>
+                                                <span class="currency-full">Ethereum</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="exchange-details">
+                            <div class="detail-item">
+                                <i class="fas fa-clock"></i>
+                                <div class="detail-content">
+                                    <span>Время обмена</span>
+                                    <strong>5-10 минут</strong>
+                                </div>
+                            </div>
+                            <div class="detail-item">
+                                <i class="fas fa-shield-alt"></i>
+                                <div class="detail-content">
+                                    <span>Гарантия</span>
+                                    <strong>100% безопасность</strong>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Action Button -->
+                <button class="exchange-action-btn" id="continueBtn">
+                    <div class="btn-content">
+                        <span>Продолжить обмен</span>
+                        <div class="btn-badge">
+                            <i class="fas fa-lock"></i>
+                            <span>Безопасно</span>
+                        </div>
+                    </div>
+                    <div class="btn-arrow">
+                        <i class="fas fa-arrow-right"></i>
+                    </div>
+                </button>
+            </div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits-section" id="benefits">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Почему выбирают нас</h2>
+                <p class="section-subtitle">Преимущества нашего сервиса</p>
+            </div>
+            
+            <div class="benefits-grid">
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="100">
+                    <div class="benefit-icon">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-bolt"></i>
+                        </div>
+                    </div>
+                    <h3>Мгновенный обмен</h3>
+                    <p>Среднее время обмена всего 5-10 минут. Автоматическая обработка заявок 24/7.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="200">
+                    <div class="benefit-icon">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-shield-alt"></i>
+                        </div>
+                    </div>
+                    <h3>Полная безопасность</h3>
+                    <p>Многоуровневая система безопасности, KYC проверка и шифрование всех данных.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="300">
+                    <div class="benefit-icon">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-chart-line"></i>
+                        </div>
+                    </div>
+                    <h3>Лучший курс</h3>
+                    <p>Конкурентные курсы обмена без скрытых комиссий и дополнительных платежей.</p>
+                </div>
+                
+                <div class="benefit-card" data-aos="fade-up" data-aos-delay="400">
+                    <div class="benefit-icon">
+                        <div class="icon-wrapper">
+                            <i class="fas fa-headset"></i>
+                        </div>
+                    </div>
+                    <h3>Поддержка 24/7</h3>
+                    <p>Круглосуточная техническая поддержка и помощь в решении любых вопросов.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- KYC Verification Modal -->
+        <div class="kyc-modal" id="kycModal">
+            <div class="kyc-modal-content">
+                <div class="kyc-header">
+                    <div class="kyc-title">
+                        <div class="kyc-icon">
+                            <i class="fas fa-user-shield"></i>
+                        </div>
+                        <h2>Проверка личности (KYC)</h2>
+                    </div>
+                    <button class="close-kyc" id="closeKyc">
+                        <i class="fas fa-times"></i>
+                    </button>
+                </div>
+                
+                <div class="kyc-progress">
+                    <div class="progress-steps">
+                        <div class="step active" data-step="1">
+                            <div class="step-circle">
+                                <span>1</span>
+                                <div class="step-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="step-label">Заявка</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step" data-step="2">
+                            <div class="step-circle">
+                                <span>2</span>
+                                <div class="step-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="step-label">KYC</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step" data-step="3">
+                            <div class="step-circle">
+                                <span>3</span>
+                                <div class="step-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="step-label">Проверка</div>
+                        </div>
+                        <div class="step-line"></div>
+                        <div class="step" data-step="4">
+                            <div class="step-circle">
+                                <span>4</span>
+                                <div class="step-check">
+                                    <i class="fas fa-check"></i>
+                                </div>
+                            </div>
+                            <div class="step-label">Завершено</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Step 1: Exchange Details -->
+                <div class="kyc-step active" id="step1">
+                    <h3>Детали обмена</h3>
+                    <div class="exchange-summary">
+                        <div class="summary-card">
+                            <div class="summary-item">
+                                <span>Вы отдаете</span>
+                                <div class="summary-value" id="summaryFrom">
+                                    <strong>100 USDT</strong>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <span>Вы получаете</span>
+                                <div class="summary-value" id="summaryTo">
+                                    <strong>8 950 RUB</strong>
+                                </div>
+                            </div>
+                            <div class="summary-divider"></div>
+                            <div class="summary-item">
+                                <span>Курс</span>
+                                <div class="summary-value" id="summaryRate">
+                                    <span>1 USDT = 89.50 RUB</span>
+                                </div>
+                            </div>
+                            <div class="summary-item">
+                                <span>Комиссия</span>
+                                <div class="summary-value" id="summaryFee">
+                                    <span>0.5%</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="user-data-form">
+                        <div class="form-group">
+                            <label for="userEmail">
+                                <i class="fas fa-envelope"></i>
+                                <span>Email для уведомлений</span>
+                            </label>
+                            <input type="email" id="userEmail" placeholder="your@email.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="userWallet">
+                                <i class="fas fa-wallet"></i>
+                                <span>Кошелек для получения</span>
+                            </label>
+                            <input type="text" id="userWallet" placeholder="Введите адрес кошелька">
+                        </div>
+                    </div>
+                    
+                    <button class="kyc-next-btn" data-next="2">
+                        <span>Начать проверку KYC</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+                
+                <!-- Step 2: KYC Verification -->
+                <div class="kyc-step" id="step2">
+                    <h3>Проверка личности</h3>
+                    <div class="kyc-info">
+                        <i class="fas fa-info-circle"></i>
+                        <p>Для завершения обмена необходимо подтвердить вашу личность. Загрузите фотографии паспорта с двух сторон.</p>
+                    </div>
+                    
+                    <div class="passport-upload">
+                        <div class="upload-section">
+                            <div class="upload-header">
+                                <h4>Лицевая сторона паспорта</h4>
+                                <span class="upload-required">Обязательно</span>
+                            </div>
+                            <div class="upload-area front-side" id="frontUpload">
+                                <div class="upload-placeholder">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                    <div class="upload-text">
+                                        <p>Загрузите фото</p>
+                                        <span>Разворот с фото и данными</span>
+                                    </div>
+                                </div>
+                                <input type="file" accept="image/*" class="file-input" id="frontInput">
+                                <div class="preview-container" id="frontPreview"></div>
+                                <div class="upload-overlay">
+                                    <i class="fas fa-exchange-alt"></i>
+                                    <span>Заменить фото</span>
+                                </div>
+                            </div>
+                            <div class="upload-hint">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Убедитесь, что все данные читаемы, фото четкое и без бликов</span>
+                            </div>
+                        </div>
+                        
+                        <div class="upload-section">
+                            <div class="upload-header">
+                                <h4>Оборотная сторона паспорта</h4>
+                                <span class="upload-required">Обязательно</span>
+                            </div>
+                            <div class="upload-area back-side" id="backUpload">
+                                <div class="upload-placeholder">
+                                    <div class="upload-icon">
+                                        <i class="fas fa-camera"></i>
+                                    </div>
+                                    <div class="upload-text">
+                                        <p>Загрузите фото</p>
+                                        <span>Разворот с регистрацией</span>
+                                    </div>
+                                </div>
+                                <input type="file" accept="image/*" class="file-input" id="backInput">
+                                <div class="preview-container" id="backPreview"></div>
+                                <div class="upload-overlay">
+                                    <i class="fas fa-exchange-alt"></i>
+                                    <span>Заменить фото</span>
+                                </div>
+                            </div>
+                            <div class="upload-hint">
+                                <i class="fas fa-lightbulb"></i>
+                                <span>Убедитесь, что все данные читаемы, фото четкое и без бликов</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="captcha-container">
+                        <div class="captcha-header">
+                            <h4>Подтвердите, что вы не робот</h4>
+                        </div>
+                        <div class="captcha-wrapper">
+                            <div class="captcha-box">
+                                <div class="captcha-code" id="captchaText">A3B8C</div>
+                                <button class="captcha-refresh" id="refreshCaptcha">
+                                    <i class="fas fa-redo"></i>
+                                    <span>Обновить</span>
+                                </button>
+                            </div>
+                            <div class="captcha-input-group">
+                                <input type="text" id="captchaInput" placeholder="Введите код с картинки">
+                                <button class="captcha-verify" id="verifyCaptcha">
+                                    <i class="fas fa-check"></i>
+                                    <span>Проверить</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="kyc-buttons">
+                        <button class="kyc-back-btn" data-back="1">
+                            <i class="fas fa-arrow-left"></i>
+                            <span>Назад</span>
+                        </button>
+                        <button class="kyc-next-btn" data-next="3" id="verifyKyc">
+                            <span>Подтвердить и отправить</span>
+                            <i class="fas fa-paper-plane"></i>
+                        </button>
+                    </div>
+                </div>
+                
+                <!-- Step 3: Processing -->
+                <div class="kyc-step" id="step3">
+                    <div class="processing-header">
+                        <h3>Проверка данных</h3>
+                        <div class="processing-timer">
+                            <i class="fas fa-clock"></i>
+                            <span id="timeRemaining">10 секунд</span>
+                        </div>
+                    </div>
+                    
+                    <div class="processing-animation">
+                        <div class="scan-line"></div>
+                        <div class="processing-circle">
+                            <div class="circle-progress"></div>
+                            <div class="circle-content">
+                                <i class="fas fa-shield-alt"></i>
+                            </div>
+                        </div>
+                        <p class="processing-text" id="processingText">Инициализация проверки...</p>
+                    </div>
+                    
+                    <div class="processing-steps">
+                        <div class="processing-step" id="stepIdentity">
+                            <div class="step-status">
+                                <div class="status-icon">
+                                    <i class="fas fa-user"></i>
+                                </div>
+                                <div class="status-loader"></div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Проверка личности</h4>
+                                <p>Сравнение фото с документами</p>
+                            </div>
+                            <div class="step-result">
+                                <div class="result-icon">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="processing-step" id="stepDatabase">
+                            <div class="step-status">
+                                <div class="status-icon">
+                                    <i class="fas fa-database"></i>
+                                </div>
+                                <div class="status-loader"></div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Проверка по базам</h4>
+                                <p>Анализ открытых источников</p>
+                            </div>
+                            <div class="step-result">
+                                <div class="result-icon">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="processing-step" id="stepAntiFraud">
+                            <div class="step-status">
+                                <div class="status-icon">
+                                    <i class="fas fa-user-shield"></i>
+                                </div>
+                                <div class="status-loader"></div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Антифрод проверка</h4>
+                                <p>Проверка на мошенничество</p>
+                            </div>
+                            <div class="step-result">
+                                <div class="result-icon">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="processing-step" id="stepFinal">
+                            <div class="step-status">
+                                <div class="status-icon">
+                                    <i class="fas fa-check-circle"></i>
+                                </div>
+                                <div class="status-loader"></div>
+                            </div>
+                            <div class="step-content">
+                                <h4>Финальное подтверждение</h4>
+                                <p>Обработка результатов</p>
+                            </div>
+                            <div class="step-result">
+                                <div class="result-icon">
+                                    <i class="fas fa-spinner fa-spin"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="processing-note">
+                        <i class="fas fa-exclamation-circle"></i>
+                        <p>Проверка обычно занимает не более 10 секунд. Пожалуйста, не закрывайте окно.</p>
+                    </div>
+                </div>
+                
+                <!-- Step 4: Complete -->
+                <div class="kyc-step" id="step4">
+                    <div class="success-animation">
+                        <div class="success-icon">
+                            <div class="icon-circle">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <div class="icon-rings">
+                                <div class="ring ring-1"></div>
+                                <div class="ring ring-2"></div>
+                                <div class="ring ring-3"></div>
+                            </div>
+                        </div>
+                        
+                        <h3>Проверка завершена успешно!</h3>
+                        
+                        <div class="success-message">
+                            <p>Ваша заявка <span class="order-id" id="orderId">NEX-4821</span> принята в обработку.</p>
+                            <p>Ожидайте перевод в течение <strong>5-10 минут</strong>.</p>
+                        </div>
+                        
+                        <div class="success-details">
+                            <div class="detail-card">
+                                <div class="detail-icon">
+                                    <i class="fas fa-exchange-alt"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span>Обмен</span>
+                                    <strong id="successFrom">100 USDT → 8 950 RUB</strong>
+                                </div>
+                            </div>
+                            
+                            <div class="detail-card">
+                                <div class="detail-icon">
+                                    <i class="fas fa-envelope"></i>
+                                </div>
+                                <div class="detail-content">
+                                    <span>Уведомления</span>
+                                    <strong id="userEmailDisplay">your@email.com</strong>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-info">
+                            <div class="contact-item">
+                                <div class="contact-icon">
+                                    <i class="fab fa-telegram"></i>
+                                </div>
+                                <div class="contact-content">
+                                    <h4>Поддержка в Telegram</h4>
+                                    <a href="#" id="telegramLink">@NexusExchangeSupport</a>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="final-actions">
+                            <button class="new-exchange-btn" id="newExchange">
+                                <i class="fas fa-exchange-alt"></i>
+                                <span>Новый обмен</span>
+                            </button>
+                            <button class="copy-order-btn" id="copyOrderId">
+                                <i class="fas fa-copy"></i>
+                                <span>Копировать ID</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- FAQ Section -->
+        <section class="faq-section" id="faq">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <p class="section-subtitle">Все, что нужно знать об обмене</p>
+            </div>
+            
+            <div class="faq-container">
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="100">
+                    <div class="faq-question">
+                        <h3>Зачем нужна проверка KYC?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>KYC (Know Your Customer) - это обязательная процедура для предотвращения мошенничества и отмывания денег. Мы проверяем личность клиентов для обеспечения безопасности всех операций и соответствия международным стандартам AML (Anti-Money Laundering).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="200">
+                    <div class="faq-question">
+                        <h3>Сколько времени занимает обмен?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Большинство обменов выполняется в течение 5-10 минут после подтверждения KYC. Время может увеличиться при высокой нагрузке, для крупных сумм или в нерабочее время банков-партнеров. Статус заявки можно отслеживать в личном кабинете.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="300">
+                    <div class="faq-question">
+                        <h3>Какие документы нужны для проверки?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Для физических лиц: паспорт с обеих сторон (разворот с фото и разворот с регистрацией). Для юридических лиц: документы компании, учредительные документы и документы, подтверждающие полномочия представителя. Иногда может потребоваться селфи с паспортом для дополнительной проверки.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-item" data-aos="fade-up" data-aos-delay="400">
+                    <div class="faq-question">
+                        <h3>Есть ли ограничения по суммам?</h3>
+                        <div class="faq-icon">
+                            <i class="fas fa-chevron-down"></i>
+                        </div>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Минимальная сумма обмена - 10 USDT (или эквивалент). Максимальная сумма зависит от уровня верификации и может достигать 50,000 USDT в сутки. Для увеличения лимитов необходимо пройти расширенную верификацию.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-main">
+                <div class="footer-logo">
+                    <div class="logo-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <div class="logo-text">
+                        <span>NEXUS<span class="logo-highlight">EX</span></span>
+                        <span class="logo-tagline">Secure Crypto Exchange</span>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="link-group">
+                        <h4>Сервис</h4>
+                        <a href="#exchange" class="footer-link">Обмен валют</a>
+                        <a href="#rates" class="footer-link">Курсы</a>
+                        <a href="#benefits" class="footer-link">Преимущества</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Информация</h4>
+                        <a href="#faq" class="footer-link">FAQ</a>
+                        <a href="#" class="footer-link">Политика конфиденциальности</a>
+                        <a href="#" class="footer-link">Пользовательское соглашение</a>
+                    </div>
+                    
+                    <div class="link-group">
+                        <h4>Контакты</h4>
+                        <a href="#" class="footer-link">Поддержка</a>
+                        <a href="#" class="footer-link">Telegram</a>
+                        <a href="#" class="footer-link">Email</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <div class="footer-copyright">
+                    <p>© 2024 NEXUS Exchange. Все права защищены.</p>
+                    <p class="disclaimer">Сервис не предоставляет финансовые услуги. Все операции проводятся пользователями самостоятельно.</p>
+                </div>
+                
+                <div class="footer-social">
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-telegram"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-twitter"></i>
+                    </a>
+                    <a href="#" class="social-icon">
+                        <i class="fab fa-github"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Notifications -->
+    <div class="notification-container" id="notificationContainer"></div>
+
+    <!-- External Libraries -->
+    <script src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+    <!-- AOS Animation Library -->
+    <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>
